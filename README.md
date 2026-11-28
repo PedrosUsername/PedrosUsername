@@ -1,12 +1,12 @@
 ### Scored well on r/foodporn recently:
 
-<p align="left"><sub>last updated at: 27 Nov 2026 at 23:28:28</sub></p>
+<p align="left"><sub>last updated at: 28 Nov 2026 at 22:08:25</sub></p>
 
 |   |
 | --- |
-| <sub>[Posted by: u/Squishy_Boy][source]</sub> |
-| **Pretty deviled eggs!** | 
-|<p align="center"> <img alt="image" src="https://i.redd.it/twhmztchkv3i1.jpeg" width="550" /> </p>|
+| <sub>[Posted by: u/thaislandprincess][source]</sub> |
+| **I cooked &amp; fed the homeless Thanksgiving dinners. Garlic Parmesan mashed potatoes, green beans, baked mac, turkey, &amp; gravy from my turkey drippings.** | 
+|<p align="center"> <img alt="image" src="https://i.redd.it/rpwx9crece4i1.jpeg" width="550" /> </p>|
 |   |
 
 ### Hey, what's up?
@@ -30,5 +30,5 @@ I'm Pedro. I like coding, animation, witch-house and video games.<br><br>
   
 [linkedin]: https://linkedin.com/in/pedro-h-r-gomes-8a487b14a/
 [gmail]: mailto:pilique11@gmail.com
-[source]: https://reddit.com/r/FoodPorn/comments/1y5qlvi/pretty_deviled_eggs/
+[source]: https://reddit.com/r/FoodPorn/comments/1y7svxy/i_cooked_fed_the_homeless_thanksgiving_dinners/
 [redditAPI]: https://www.reddit.com/dev/api/
