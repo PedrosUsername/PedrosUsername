@@ -1,12 +1,12 @@
 ### Scored well on r/foodporn recently:
 
-<p align="left"><sub>last updated at: 04 Dec 2026 at 22:30:50</sub></p>
+<p align="left"><sub>last updated at: 05 Dec 2026 at 22:18:56</sub></p>
 
 |   |
 | --- |
-| <sub>[Posted by: u/Squishy_Boy][source]</sub> |
-| **Pretty deviled eggs!** | 
-|<p align="center"> <img alt="image" src="https://i.redd.it/twhmztchkv3i1.jpeg" width="550" /> </p>|
+| <sub>[Posted by: u/KaleEmpty9985][source]</sub> |
+| **Meatballs with mashed potatoes, brown cream sauce, swedish pressed cucumber and sweetened lingonberries** | 
+|<p align="center"> <img alt="image" src="https://i.redd.it/pcpujjzb1q5i1.jpeg" width="550" /> </p>|
 |   |
 
 ### Hey, what's up?
@@ -30,5 +30,5 @@ I'm Pedro. I like coding, animation, witch-house and video games.<br><br>
   
 [linkedin]: https://linkedin.com/in/pedro-h-r-gomes-8a487b14a/
 [gmail]: mailto:pilique11@gmail.com
-[source]: https://reddit.com/r/FoodPorn/comments/1y5qlvi/pretty_deviled_eggs/
+[source]: https://reddit.com/r/FoodPorn/comments/1ydf2cy/meatballs_with_mashed_potatoes_brown_cream_sauce/
 [redditAPI]: https://www.reddit.com/dev/api/
