@@ -1,6 +1,6 @@
 ### Scored well on r/foodporn recently:
 
-<p align="left"><sub>last updated at: 17 Dec 2026 at 19:45:16</sub></p>
+<p align="left"><sub>last updated at: 18 Dec 2026 at 19:46:10</sub></p>
 
 |   |
 | --- |
