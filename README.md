@@ -1,12 +1,12 @@
 ### Scored well on r/foodporn recently:
 
-<p align="left"><sub>last updated at: 24 Dec 2026 at 20:40:06</sub></p>
+<p align="left"><sub>last updated at: 25 Dec 2026 at 20:34:31</sub></p>
 
 |   |
 | --- |
-| <sub>[Posted by: u/KaleEmpty9985][source]</sub> |
-| **Meatballs with mashed potatoes, brown cream sauce, swedish pressed cucumber and sweetened lingonberries** | 
-|<p align="center"> <img alt="image" src="https://i.redd.it/pcpujjzb1q5i1.jpeg" width="550" /> </p>|
+| <sub>[Posted by: u/cookingboy][source]</sub> |
+| **An American breakfast plate in Nagoya, Japan** | 
+|<p align="center"> <img alt="image" src="https://i.redd.it/87bzxuf7r09i1.jpeg" width="550" /> </p>|
 |   |
 
 ### Hey, what's up?
@@ -30,5 +30,5 @@ I'm Pedro. I like coding, animation, witch-house and video games.<br><br>
   
 [linkedin]: https://linkedin.com/in/pedro-h-r-gomes-8a487b14a/
 [gmail]: mailto:pilique11@gmail.com
-[source]: https://reddit.com/r/FoodPorn/comments/1ydf2cy/meatballs_with_mashed_potatoes_brown_cream_sauce/
+[source]: https://reddit.com/r/FoodPorn/comments/1yqog57/an_american_breakfast_plate_in_nagoya_japan/
 [redditAPI]: https://www.reddit.com/dev/api/
